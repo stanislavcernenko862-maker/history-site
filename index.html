@@ -1,12 +1,42 @@
+
 <!doctype html>
-<html lang="ru"><head><meta charset="utf-8">
-<title>Исторический портал</title>
-<link rel="stylesheet" href="styles.css">
-<script src="app.js"></script>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Исторический портал преподавателя</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
 </head>
 <body>
-<h1>Исторический портал</h1>
-<p>Главная страница</p>
-<a href="topics.html">Темы</a> | <a href="quiz.html">Тесты</a>
-<div id="today-list"></div>
+<header class="header">
+  <nav class="nav container">
+    <a class="brand" href="index.html">Исторический портал</a>
+    <a class="active" href="index.html">Главная</a>
+    <a href="topics.html">Темы и материалы</a>
+    <a href="quiz.html">Тесты</a>
+    <a href="about.html">О проекте</a>
+  </nav>
+  <div class="hero container">
+    <h1>Материалы, тесты и «Этот день в истории»</h1>
+    <p>Готовый каркас образовательного сайта по истории: публикации, тесты с разбором, события по датам.</p>
+    <p style="margin-top:12px">
+      <a class="btn" href="topics.html">Перейти к темам</a>
+      <a class="btn" href="quiz.html">Открыть тест</a>
+    </p>
+  </div>
+</header>
+<main class="container">
+  <section>
+    <h2>Этот день в истории</h2>
+    <div id="today-list" class="grid"></div>
+  </section>
+  <hr>
+  <section class="grid">
+    <div class="card"><h3>Публикации</h3><p>Страницы тем с иллюстрациями, источниками и заданиями.</p><span class="badge">Темы</span></div>
+    <div class="card"><h3>Тесты</h3><p>Вопросы с выбором ответа, итоговый балл и разбор.</p><span class="badge">MCQ</span></div>
+    <div class="card"><h3>Мультимедиа</h3><p>Встраивайте изображения и видео (YouTube/Vimeo).</p><span class="badge">Видео / Фото</span></div>
+    <div class="card"><h3>Локальные результаты</h3><p>Попытки сохраняются на устройстве студента (localStorage).</p><span class="badge">Без сервера</span></div>
+  </section>
+</main>
+<footer class="footer">© 2025 Исторический портал преподавателя</footer>
 </body></html>

@@ -1,1 +1,38 @@
-<!doctype html><html lang='ru'><head><meta charset='utf-8'><title>Тесты</title></head><body><h1>Тесты</h1></body></html>
+
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Тесты</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+<header class="header">
+  <nav class="nav container">
+    <a class="brand" href="index.html">Исторический портал</a>
+    <a href="index.html">Главная</a>
+    <a href="topics.html">Темы и материалы</a>
+    <a class="active" href="quiz.html">Тесты</a>
+    <a href="about.html">О проекте</a>
+  </nav>
+  <div class="hero container">
+    <h1>Тестирование</h1>
+    <p>Загрузите нужный тест через параметр <span class="kbd">?q=имя_файла.json</span> из папки <span class="kbd">data</span>. По умолчанию — <span class="kbd">sample_quiz.json</span>.</p>
+  </div>
+</header>
+<main class="container">
+  <section class="card">
+    <label>Имя студента (необязательно): <input id="student-name" type="text" placeholder="Имя и группа"></label>
+    <p><button class="btn" id="start-quiz">Начать тест</button></p>
+    <div id="quiz-root"></div>
+    <div id="quiz-area"></div>
+    <div id="quiz-result"></div>
+  </section>
+  <section class="card">
+    <h2>Попытки на этом устройстве</h2>
+    <div id="attempts-box" class="small"></div>
+  </section>
+</main>
+<footer class="footer">© 2025 Исторический портал преподавателя</footer>
+</body></html>
