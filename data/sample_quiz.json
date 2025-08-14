@@ -1,0 +1,13 @@
+{
+  "title": "Тест",
+  "questions": [
+    {
+      "text": "Вопрос?",
+      "options": [
+        "A",
+        "B"
+      ],
+      "answer": 0
+    }
+  ]
+}
